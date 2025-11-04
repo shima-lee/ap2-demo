@@ -1,0 +1,26 @@
+# AP2 Demo 项目依赖
+
+# Web 框架
+flask==3.0.0
+flask-cors==4.0.0
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# HTTP 客户端
+requests==2.31.0
+
+# DeepSeek API (使用 requests，无需额外依赖)
+# 注意：DeepSeek API 使用与 OpenAI 兼容的格式
+
+# 环境变量管理
+python-dotenv==1.0.0
+
+# JSON 处理
+pydantic==2.5.0
+
+# 日志
+loguru==0.7.2
+
+# 可选：Google AI SDK（如果需要完整的 AI 功能）
+# google-generativeai==0.3.0
+
